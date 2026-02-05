@@ -1,0 +1,6 @@
+@CamelAPI.Endpoint_HostAddress = http://localhost:5259
+
+GET {{CamelAPI.Endpoint_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

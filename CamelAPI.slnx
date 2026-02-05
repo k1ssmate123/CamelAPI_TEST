@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="CamelAPI.Data/CamelAPI.Data.csproj" />
+  <Project Path="CamelAPI.Endpoint/CamelAPI.Endpoint.csproj" />
+  <Project Path="CamelAPI.Models/CamelAPI.Models.csproj" />
+  <Project Path="CamelAPI.Test/CamelAPI.Test.csproj" Id="0ff1c504-5edc-44e4-af30-6689f40db3e9" />
+</Solution>
